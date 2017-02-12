@@ -30,7 +30,7 @@ I think it used to be default behavior in iTop to show all related tickets for a
 Anyhow, in my case I want to have quick access to the complete overview of tickets. 
 This model change takes care of that, so you can for example easily see all issues related to a PC. 
 
-# Class: IP Devices  
+## Class: IP Devices  
 Originated as an adjustment to IP Phones.
 However, to make it more fitting for future purposes, I first added a class IP Device. 
 It's very similar to a network device, but it's been defined at the same level as PC, Printer and DataCenter Device.
@@ -45,8 +45,21 @@ This makes sense, because a lot of IP Phones are small switches - put between a 
 
 It also adds an IP Camera class.
 
+**Warning**: 
+Please backup your existing IP Phones. It might be best to:
+1. export your existing IP Phones to a CSV-file
+2. delete them in iTop
+3. install the extension,
+3. adjust the CSV to the redefined IP Phone class 
+4. import from CSV 
 
-# Class: Monitor 
+It's unknown to me if you'll keep related documents etc. 
+I wasn't satisfied with the default IPPhone class, so I never used it and had no data to lose. 
+
+
+
+
+## Class: Monitor 
 This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial. 
 
 However, one important issue has been fixed. If you use the original example, you can create a new monitor CI. 
@@ -54,7 +67,7 @@ If you want to define a new model, you can do so, but there's no model type "Mon
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
 
-# Class: User Request - don't make title read-only on resolve
+## Class: User Request - don't make title read-only on resolve
 Tickets are quickly marked as resolved. This makes the title attribute read-only. 
 If you still want to give the ticket a more meaningful title, you need to reopen the ticket. 
 However, this may lead to users and agents receiving notifications (if configured). 
