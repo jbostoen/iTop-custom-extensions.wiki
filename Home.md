@@ -21,13 +21,14 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 
 
 # Details of the extensions
-## Class: Change (ITIL) - don't automatically add impacted CIs
-While it might be beneficial to see all issues which might have impacted a CI by looking at the CI's tickets, 
-it makes the Change's related CIs tab full of irrelevant 'computed' CIs. 
+## Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
+It's nice to pick any CI and see which changes may have caused a form of impact on it.
+However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the change.
 
 Say you add a firewall rule to open up a new port for one specific application. 
-On adding the firewall rule, iTop adds all related applications to the related CI's tab. 
-While it's good to have an Impact Analysis tab, this behavior makes the actual change more obscure.
+On adding the firewall rule, iTop adds everything related to the firewall to this user request.
+To see a Change's complete *possible* impact, you can still view the *Impact Analysis* tab.
+
 
 ## Class: Functional CI - show all related tickets 
 I think it used to be default behavior in iTop to show all related tickets for a CI. 
@@ -71,14 +72,13 @@ If you want to define a new model, you can do so, but there's no model type "Mon
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
 
-## Class: User Request (ITIL) - don't automatically add impacted CIs
-While it might be beneficial to see all issues which might have impacted a CI by looking at the CI's tickets, 
-it makes the User Request's related CIs tab full of irrelevant 'computed' CIs. 
-
+## Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
+It's nice to pick any CI and see which tickets may have caused a form of impact on it.
+However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the user request.
 
 Say you add a firewall rule to open up a new port for one specific application. 
-On adding the firewall rule, iTop adds all related applications to the related CI's tab. 
-While it's good to have an Impact Analysis tab, this behavior makes the actual change more obscure.
+On adding the firewall rule, iTop adds everything related to the firewall to this user request.
+Sadly, contrary to a Change, the User Request does not have the *Impact Analysis* tab.
 
 
 ## Class: User Request (ITIL) - don't make title read-only (on resolve)
