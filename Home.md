@@ -11,17 +11,17 @@ Support is not guaranteed, they may or may not be compatible with previous/futur
 Some changes to the data model are only available for the **ITIL**-compliant iTop.
 
 # Overview of our extensions
-* **Class: Change (ITIL-based) - don't automatically add impacted CI's (on insert/update)**
+* **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: Functional CI - show all related tickets**
 * **Class: IP Devices** 
 * **Class: Monitor**  
-* **Class: UserRequest (ITIL-based) - don't automatically add impacted CI's (on insert/update)**
-* **Class: UserRequest (ITIL-based) - don't make title read-only (on resolve)**
-* **Class: UserRequest (ITIL-based) - make solution optional (on resolve)**
+* **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
+* **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
+* **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 
 
 # Details of the extensions
-## Class: Change (ITIL-based) - don't automatically add impacted CIs
+## Class: Change (ITIL) - don't automatically add impacted CIs
 While it might be beneficial to see all issues which might have impacted a CI by looking at the CI's tickets, 
 it makes the Change's related CIs tab full of irrelevant 'computed' CIs. 
 
@@ -71,7 +71,7 @@ If you want to define a new model, you can do so, but there's no model type "Mon
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
 
-## Class: User Request (ITIL-based) - don't automatically add impacted CIs
+## Class: User Request (ITIL) - don't automatically add impacted CIs
 While it might be beneficial to see all issues which might have impacted a CI by looking at the CI's tickets, 
 it makes the User Request's related CIs tab full of irrelevant 'computed' CIs. 
 
@@ -81,7 +81,7 @@ On adding the firewall rule, iTop adds all related applications to the related C
 While it's good to have an Impact Analysis tab, this behavior makes the actual change more obscure.
 
 
-## Class: User Request (ITIL-based) - don't make title read-only (on resolve)
+## Class: User Request (ITIL) - don't make title read-only (on resolve)
 Tickets are quickly marked as resolved. This makes the title attribute read-only. 
 If you still want to give the ticket a more meaningful title, you need to reopen the ticket. 
 However, this may lead to users and agents receiving notifications (if configured). 
@@ -89,7 +89,7 @@ However, this may lead to users and agents receiving notifications (if configure
 This change in the datamodel makes sure you can modify the title any time without consequences.
 
 
-## Class: User Request (ITIL-based) - make solution optional (on resolve)
+## Class: User Request (ITIL) - make solution optional (on resolve)
 A mandatory solution seems logical, but in our case, it would often a copy-paste of the latest public log entry.
 Putting a single character in the solution's field doesn't add anything either.
 
