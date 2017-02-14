@@ -18,6 +18,7 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
 * **Class: UserRequest (ITIL) - make solution optional (on resolve)**
+* **Class: UserRequest (ITIL) - orgin: add 'in person'**
 
 
 # Details of the extensions
@@ -93,4 +94,9 @@ This change in the datamodel makes sure you can modify the title any time withou
 A mandatory solution seems logical, but in our case, it would often a copy-paste of the latest public log entry.
 Putting a single character in the solution's field doesn't add anything either.
 
+
+
+
+## Class: User Request (ITIL) - origin - add option 'in person'
+When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
 
