@@ -14,6 +14,7 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: Functional CI - show all related tickets**
 * **Class: IP Devices** 
+* **Class: IP Devices - use TeemIP module** (requires Combodo's TeemIP module for iTop)
 * **Class: Monitor**  
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
@@ -63,6 +64,12 @@ It's unknown to me if you'll keep related documents etc.
 I wasn't satisfied with the default IPPhone class, so I never used it and had no data to lose. 
 
 
+## Class: IP Devices - use TeemIP module
+Requires Combodo's TeemIP for iTop module.
+Adds dropdown list where you can select IPs instead of having the user type it. 
+
+Note: when viewing the IP Address object, you will **NOT** see IP Camera, IP Device, IP Phone on the Related CIs tab.
+(see issue 15).
 
 
 ## Class: Monitor 
