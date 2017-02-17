@@ -11,16 +11,18 @@ Support is not guaranteed, they may or may not be compatible with previous/futur
 Some changes to the data model are only available for the **ITIL**-compliant iTop.
 
 # Overview of our extensions
+Stable:
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: Functional CI - show all related tickets**
-* **Class: IP Devices** 
-* **Class: IP Devices - use TeemIP module** (requires Combodo's TeemIP module for iTop)
 * **Class: Monitor**  
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
 * **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 * **Class: UserRequest (ITIL) - orgin: add 'in person'**
 
+Experimental:
+* **Class: IP Devices** 
+* **Class: IP Devices - use TeemIP module** (requires Combodo's TeemIP module for iTop)
 
 # Details of the extensions
 ## Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
