@@ -7,6 +7,7 @@ iTop allows for a lot of customization. Currently, our modules/extensions mainly
 
 They are all released as I'm using them myself on **iTop 2.3.3**.
 Support is not guaranteed, they may or may not be compatible with previous/future versions. 
+I'm also not taking into account compatibility with any (non) official extensions.
 
 Some changes to the data model are only available for the **ITIL**-compliant iTop.
 
