@@ -16,10 +16,24 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 * **Class: Functional CI - show all related tickets**
 * **Class: IP Devices** 
 * **Class: Monitor**  
+* **Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)**
+* **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
 * **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 * **Class: UserRequest (ITIL) - orgin: add 'in person'**
+
+Details below.
+
+# Installing
+1. Place all folders with prefix jb- in iTop/web/extensions
+2. Make sure permissions of iTop/web/conf/production/config-itop.php are set to read/write
+3. Browse your iTop installation and re-run the iTop installation/upgrade wizard. ( example http://itop/web/setup ).
+
+# Upgrading
+1. Remove any previous versions of the extensions (iTop/web/extensions, folders starting with prefix: jb-).
+2. See release notes if they contain any additional steps.
+3. Check steps for installation.
 
 
 # Details of the extensions
@@ -73,6 +87,12 @@ However, one important issue has been fixed. If you use the original example, yo
 If you want to define a new model, you can do so, but there's no model type "Monitor". 
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
+
+## Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
+Allows a normal change to still be rejected in any phase prior to implementation.
+
+## Class: NormalChange and RoutineChange (ITIL) - don't make title read-only
+Title can always be changed.
 
 ## Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
 It's nice to pick any CI and see which tickets may have caused a form of impact on it.
