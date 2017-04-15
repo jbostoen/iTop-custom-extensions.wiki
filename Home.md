@@ -13,7 +13,7 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 
 # Overview of our extensions
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
-* **Class: Functional CI - show all related tickets**
+* **Class: Functional CI - show all related tickets (not only active)**
 * **Class: IP Devices** 
 * **Class: Monitor**  
 * **Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)**
