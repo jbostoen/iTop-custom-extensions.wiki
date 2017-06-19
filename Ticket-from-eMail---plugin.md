@@ -26,12 +26,13 @@ There's quite a few policies. Most policies have the option to bounce and delete
 * **Title Pattern** - example: /R-([0-9]{6})/ 	 	 
 * **Stimuli to apply** - example: reopen ticket?
 
+```
     service_id:1
     impact:3
     agent_id:395
     team_id:2
     status:assigned
-	 	 
+```	 	 
 
 	 	 
 # Emails in Error
@@ -78,11 +79,11 @@ There's quite a few policies. Most policies have the option to bounce and delete
 * **Bounce message**
 * **Default values for new contact** - see example
 
-`
+```
 	org_id:1  
 	first_name:Unknown  
 	name:Caller 
-`
+```
 
 ( creates a contact named 'Unknown Caller', belonging to first organization in iTop)
 	 	 
