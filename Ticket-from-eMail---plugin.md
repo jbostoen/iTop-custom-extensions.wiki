@@ -2,8 +2,27 @@ Our Ticket from eMail plugin is a fork from Combodo's Ticket from eMail (version
 
 Despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. This couldn't be blocked on Microsoft Exchange. This plugin however is a reworked version of the Combodo extension.
 
-There's quite a few policies. Most policies have the option to bounce and delete the message (with a custom bounce subject and/or message), to simply delete it or just mark it as an error (kept in mailbox). Most policies also have one fallback option.
+# Basics about policies
+There's quite a few policies. 
 
+They all have:
+* eMail - behavior: always 'bounce and delete', 'delete', 'mark as error'. Sometimes fallbacks are possible.
+* bounce subject - message subject when message is bounced back to sender (caller)
+* bounce message - message content when message is bounced back to sender (caller)
+
+In the bounce message, some variables can be used. In fact, most (all?) strings from the EmailMessage class are supported. So in the bounce subject/message, you can use $mail->Subject etc. (list below)
+
+```	
+Body
+BodyFormat
+CallerEmail
+CallerName
+Date
+MessageId 
+Recipient
+Subject
+UIDL
+```	
 
 # Configuration
 ## Mailbox Configuration
