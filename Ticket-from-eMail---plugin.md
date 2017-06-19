@@ -78,10 +78,11 @@ There's quite a few policies. Most policies have the option to bounce and delete
 * **Bounce message**
 * **Default values for new contact** - see example
 
+`
     org_id:1
     first_name:Unknown
     name:Caller
-
+`
 
 ( creates a contact named 'Unknown Caller', belonging to first organization in iTop)
 	 	 
