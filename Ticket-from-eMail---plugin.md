@@ -13,8 +13,9 @@ They all have:
 In the bounce message, some variables can be used. In fact, most (all?) strings from the EmailMessage class are supported. So in the bounce subject/message, you can use $mail->Subject etc. (list below)
 
 ```	
-Body
 BodyFormat
+BodyText
+BodyTextPlain (not a property of Email Message, but gives a version with HTML tags stripped)
 CallerEmail
 CallerName
 Date
