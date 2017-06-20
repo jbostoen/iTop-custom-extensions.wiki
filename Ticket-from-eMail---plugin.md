@@ -1,4 +1,6 @@
-Our Ticket from eMail plugin is a fork from Combodo's Ticket from eMail (version 3.0.5).
+Our Ticket from eMail plugin is a fork from Combodo's Ticket from eMail (version 3.0.5). 
+* **jb-email-synchro** is currently mostly the same as combodo-email-synchro and might be dropped. However, one thing is important here: use_message_id_as_uid is recommended to be set to 'true' in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be undesired for IMAP connections!)
+
 
 Despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. This couldn't be blocked on Microsoft Exchange. This plugin however is a reworked version of the Combodo extension.
 
