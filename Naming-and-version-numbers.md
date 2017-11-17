@@ -1,6 +1,6 @@
 
 # Commit version numbers
-* Will be: Version <European date format>-<time>
+* Will be: Version 'European date format'-'time'
 
 # Naming
 * Folders will start with prefix **jb-**
