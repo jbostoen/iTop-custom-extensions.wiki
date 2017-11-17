@@ -19,3 +19,5 @@ Future:
 The goal is to keep supporting all extensions as long as they make sense. If iTop adds or removes a certain feature or changes datamodels, some extensions may become obsolete.
 
 
+# User support
+These extensions are developed for internal use at the organization where I work. I'll be testing them, but there's no supported guaranteed.
