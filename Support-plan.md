@@ -20,4 +20,7 @@ The goal is to keep supporting all extensions as long as they make sense. If iTo
 
 
 # User support
-These extensions are developed for internal use at the organization where I work. I'll be testing them, but there's no supported guaranteed.
+These extensions are developed for internal use at the organization where I work. I'll be testing them, but there's no supported guaranteed. Most things will be small changes, e.g. making fields not read-only. 
+
+Other changes will implement new classes which might not be supported in the future; depending on how things develop. Use those sort of extensions at your own risk.
+
