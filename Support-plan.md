@@ -1,0 +1,18 @@
+# Updates
+
+## Branches, master and legacy
+The current plan is to create a new branch for each iTop version which is not just a maintenance release.
+
+This GitHub was created to host extensions which were made for iTop 2.3.x-releases. 
+
+With the release of iTop 2.4.x:
+- **master branch** is now being used to create a version which is fully compatible with 2.4.x-releases. As for version dependencies, we will raise them to the iTop 2.4.x version numbers, even it may not be necessary yet. This should serve us well in future development/compatibility.
+- **legacy branch** contains the last updates for iTop 2.3.x series, but will not be updated anymore. It's here for those people who don't want to upgrade to iTop 2.4.x just yet.
+
+Future:
+- currently planned version for iTop seems to be 2.5.x, so we're not expecting major changes. *IF* we migrate, the same scenario as above will be used. Also, the legacy branch for 2.3.x will be completely removed.
+
+## Goal
+The goal is to keep supporting all extensions as long as they make sense. If iTop adds or removes a certain feature or changes datamodels, some extensions may become obsolete.
+
+
