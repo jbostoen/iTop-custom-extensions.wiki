@@ -1,3 +1,6 @@
+# iTop version
+We're currently developing for iTop 2.4.x and specifically the ITIL-version.
+
 # Updates
 
 ## Branches, master and legacy
