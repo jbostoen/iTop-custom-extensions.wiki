@@ -1,5 +1,5 @@
 Our **Mail to Ticket automation** is a fork from Combodo's Mail to Ticket Automation (version 3.0.7). 
-One thing is important here: **use_message_id_as_uid is recommended to be set to 'true'** in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
+One thing is important here: we highly recommend to set **use_message_id_as_uid** to 'true' in the config flie in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
 
 We noted a few situations where the Combodo-version was not sufficient enough. 
 We added some options to bounce (ignore and auto-reply to) the message.
