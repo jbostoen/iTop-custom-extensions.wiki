@@ -5,7 +5,7 @@ iTop is an open source CMDB and can be ITIL-compliant. It's the ideal platform t
 
 iTop allows for a lot of customization. Currently, our modules/extensions mainly make adjustments to the data model. You can choose any combination of our extensions.
 
-They are all released as I'm using them myself on **iTop 2.3.3**.
+They are all released as I'm using them myself on **iTop 2.4.0**.
 Support is not guaranteed, they may or may not be compatible with previous/future versions. 
 I'm also not taking into account compatibility with any (non) official extensions.
 
@@ -22,6 +22,7 @@ Some changes to the data model are only available for the **ITIL**-compliant iTo
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
 * **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 * **Class: UserRequest (ITIL) - orgin: add 'in person'**
+* **Feature: Mail to Ticket Automation**
 
 Details below.
 
@@ -120,4 +121,8 @@ Putting a single character in the solution's field doesn't add anything either.
 
 ## Class: User Request (ITIL) - origin - add option 'in person'
 When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
+
+
+## Feature: Mail to Ticket Automation
+We extended the Combodo version with some additional options. See separate Wiki page.
 
