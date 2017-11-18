@@ -82,7 +82,7 @@ I wasn't satisfied with the default IPPhone class, so I never used it and had no
 
 
 ## Class: Monitor 
-This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial. 
+This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial, extended with some fields (number of ports: VGA, HDMI, DisplayPort)
 
 However, one important issue has been fixed. If you use the original example, you can create a new monitor CI. 
 If you want to define a new model, you can do so, but there's no model type "Monitor". 
