@@ -1,8 +1,12 @@
-Our Ticket from eMail plugin is a fork from Combodo's Ticket from eMail (version 3.0.5). 
-* **jb-email-synchro** is currently mostly the same as combodo-email-synchro and might be dropped. However, one thing is important here: **use_message_id_as_uid is recommended to be set to 'true' **in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be undesired for IMAP connections!)
+Our **Mail to Ticket automation** is a fork from Combodo's Mail to Ticket Automation (version 3.0.7). 
+One thing is important here: **use_message_id_as_uid is recommended to be set to 'true' **in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
 
+We noted a few situations where the Combodo-version was not sufficient enough. 
+We added some options to bounce (ignore and auto-reply to) the message.
+* despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. When other recipients replied to all, this generated new tickets rather than it updated the ticket. We couldn't avoid this behavior with mail rules.
+* despite a bold red warning, people still replied to mails after a ticket was closed. But we never noticed those replies.
+* some similar situations
 
-Despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. This couldn't be blocked on Microsoft Exchange. This plugin however is a reworked version of the Combodo extension.
 
 # Basics about policies
 There's quite a few policies. 
