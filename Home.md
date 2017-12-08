@@ -9,20 +9,27 @@ They are all released as I'm using them myself on **iTop 2.4.0**.
 Support is not guaranteed, they may or may not be compatible with previous/future versions. 
 I'm also not taking into account compatibility with any (non) official extensions.
 
-Some changes to the data model are only available for the **ITIL**-compliant iTop.
+Some tweaks to the data model are only available for the **ITIL**-compliant iTop.
 
-# Overview of our extensions
+# Overview of our extensions and tweaks
+
+Tweaks
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
+* **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: Functional CI - show all related tickets (not only active)**
-* **Class: IP Devices** 
-* **Class: Monitor**  
 * **Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)**
 * **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
+* **Class: UserRequest (ITIL) - don't make private log read-only (on close)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
 * **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 * **Class: UserRequest (ITIL) - orgin: add 'in person'**
+
+Extensions
+* **Class: IP Devices** 
+* **Class: Monitor**  
 * **Feature: Mail to Ticket Automation**
+ 
 
 Details below.
 
@@ -38,7 +45,7 @@ Details below.
 
 
 # Details of the extensions
-## Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
+## [Tweak] Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
 It's nice to pick any CI and see which changes may have caused a form of impact on it.
 However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the change.
 
@@ -47,12 +54,51 @@ On adding the firewall rule, iTop adds everything related to the firewall to thi
 To see a Change's complete *possible* impact, you can still view the *Impact Analysis* tab.
 
 
-## Class: Functional CI - show all related tickets 
+## [Tweak] Class: Functional CI - show all related tickets 
 I think it used to be default behavior in iTop to show all related tickets for a CI. 
 Anyhow, in my case I want to have quick access to the complete overview of tickets. 
 This model change takes care of that, so you can for example easily see all issues related to a PC. 
+ 
+## [Tweak] Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
+Allows a normal change to still be rejected in any phase prior to implementation.
 
-## Class: IP Devices  
+## [Tweak] Class: NormalChange and RoutineChange (ITIL) - don't make private log read-only
+Title can always be changed.
+
+## [Tweak] Class: NormalChange and RoutineChange (ITIL) - don't make title read-only
+Title can always be changed.
+
+## [Tweak] Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
+It's nice to pick any CI and see which tickets may have caused a form of impact on it.
+However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the user request.
+
+Say you add a firewall rule to open up a new port for one specific application. 
+On adding the firewall rule, iTop adds everything related to the firewall to this user request.
+Sadly, contrary to a Change, the User Request does not have the *Impact Analysis* tab.
+
+
+## [Tweak] Class: User Request (ITIL) - don't make title read-only (on resolve)
+Tickets are quickly marked as resolved. This makes the title attribute read-only. 
+If you still want to give the ticket a more meaningful title, you need to reopen the ticket. 
+However, this may lead to users and agents receiving notifications (if configured). 
+
+This change in the datamodel makes sure you can modify the title any time without consequences.
+
+
+## [Tweak] Class: User Request (ITIL) - remove resolution (on resolve)
+A mandatory solution and resolution code are asked by default. 
+But we heavily rely on the private log to document our solutions.
+In our case, it would often a copy-paste of the latest public log entry.
+Putting a single character in the solution field doesn't add anything either.
+ 
+
+## [Tweak] Class: User Request (ITIL) - origin - add option 'in person'
+When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
+
+
+
+
+## [Feature] Class: IP Devices  
 Originated as an adjustment to IP Phones.
 However, to make it more fitting for future purposes, I first added a class IP Device. 
 It's very similar to a network device, but it's been defined at the same level as PC, Printer and DataCenter Device.
@@ -79,9 +125,7 @@ It's unknown to me if you'll keep related documents etc.
 I wasn't satisfied with the default IPPhone class, so I never used it and had no data to lose. 
 
 
-
-
-## Class: Monitor 
+## [Feature] Class: Monitor 
 This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial, extended with some fields (number of ports: VGA, HDMI, DisplayPort)
 
 However, one important issue has been fixed. If you use the original example, you can create a new monitor CI. 
@@ -89,40 +133,6 @@ If you want to define a new model, you can do so, but there's no model type "Mon
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
 
-## Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
-Allows a normal change to still be rejected in any phase prior to implementation.
-
-## Class: NormalChange and RoutineChange (ITIL) - don't make title read-only
-Title can always be changed.
-
-## Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
-It's nice to pick any CI and see which tickets may have caused a form of impact on it.
-However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the user request.
-
-Say you add a firewall rule to open up a new port for one specific application. 
-On adding the firewall rule, iTop adds everything related to the firewall to this user request.
-Sadly, contrary to a Change, the User Request does not have the *Impact Analysis* tab.
-
-
-## Class: User Request (ITIL) - don't make title read-only (on resolve)
-Tickets are quickly marked as resolved. This makes the title attribute read-only. 
-If you still want to give the ticket a more meaningful title, you need to reopen the ticket. 
-However, this may lead to users and agents receiving notifications (if configured). 
-
-This change in the datamodel makes sure you can modify the title any time without consequences.
-
-
-## Class: User Request (ITIL) - make solution optional (on resolve)
-A mandatory solution seems logical, but in our case, it would often a copy-paste of the latest public log entry.
-Putting a single character in the solution's field doesn't add anything either.
-
-
-
-
-## Class: User Request (ITIL) - origin - add option 'in person'
-When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
-
-
-## Feature: Mail to Ticket Automation
+## [Feature] Mail to Ticket Automation
 We extended the Combodo version with some additional options. See separate Wiki page.
 
