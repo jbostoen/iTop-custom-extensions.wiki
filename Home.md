@@ -15,6 +15,7 @@ Some tweaks to the data model are only available for the **ITIL**-compliant iTop
 
 Tweaks
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
+* **Class: Change (ITIL) - don't make private log read-only**
 * **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: Functional CI - show all related tickets (not only active)**
 * **Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)**
@@ -22,8 +23,9 @@ Tweaks
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: UserRequest (ITIL) - don't make private log read-only (on close)**
 * **Class: UserRequest (ITIL) - don't make title read-only (on resolve)**
-* **Class: UserRequest (ITIL) - make solution optional (on resolve)**
 * **Class: UserRequest (ITIL) - orgin: add 'in person'**
+* **Class: UserRequest (ITIL) - public log after assign**
+* **Class: UserRequest (ITIL) - remove resolution (on resolve)**
 
 Extensions
 * **Class: IP Devices** 
@@ -85,15 +87,23 @@ However, this may lead to users and agents receiving notifications (if configure
 This change in the datamodel makes sure you can modify the title any time without consequences.
 
 
+## [Tweak] Class: User Request (ITIL) - origin - add option 'in person'
+When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
+
+
+## [Tweak] Class: User Request (ITIL) - public log after assign
+Only show the public log after the ticket has been assigned. If you're working with mail notifications, 
+iTop can only trigger the notification once the ticket has been created. Showing the public log in the creation step 
+invites your helpdesk agents to immediately communicate with the end user - who never gets an email.
+
+
 ## [Tweak] Class: User Request (ITIL) - remove resolution (on resolve)
 A mandatory solution and resolution code are asked by default. 
 But we heavily rely on the private log to document our solutions.
 In our case, it would often a copy-paste of the latest public log entry.
 Putting a single character in the solution field doesn't add anything either.
- 
 
-## [Tweak] Class: User Request (ITIL) - origin - add option 'in person'
-When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
+ 
 
 
 
