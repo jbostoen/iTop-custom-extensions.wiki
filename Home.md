@@ -5,7 +5,7 @@ iTop is an open source CMDB and can be ITIL-compliant. It's the ideal platform t
 
 iTop allows for a lot of customization. Currently, our modules/extensions mainly make adjustments to the data model. You can choose any combination of our extensions.
 
-They are all released as I'm using them myself on **iTop 2.4.0**.
+They are all released as I'm using them myself on **iTop 2.4.1**.
 Support is not guaranteed, they may or may not be compatible with previous/future versions. 
 I'm also not taking into account compatibility with any (non) official extensions.
 
