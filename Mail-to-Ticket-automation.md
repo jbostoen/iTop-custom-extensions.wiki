@@ -1,7 +1,7 @@
-Our **Mail to Ticket automation** is a fork from Combodo's Mail to Ticket Automation (version 3.0.7). 
-One thing is important here: we highly recommend to set **use_message_id_as_uid** to 'true' in the config flie in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
+Our **Mail to Ticket automation** is a fork from Combodo's Mail to Ticket Automation (version 3.0.11). 
+One thing is important here: we highly recommend to set **use_message_id_as_uid** to 'true' in the config file in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
 
-We noted a few situations where the Combodo-version was not sufficient enough. 
+We noted a few situations where Combodo's implementation of Mail to Ticket Automation was not sufficient enough. 
 We added some options to bounce (ignore and auto-reply to) the message.
 * despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. When other recipients replied to all, this generated new tickets rather than it updated the ticket. We couldn't avoid this behavior with mail rules.
 * despite a bold red warning, people still replied to mails after a ticket was closed. But we never noticed those replies.
