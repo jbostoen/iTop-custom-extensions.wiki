@@ -49,7 +49,8 @@ Details below.
 
 
 # Details of the extensions
-## [Tweak] Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
+## Tweaks 
+### Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
 It's nice to pick any CI and see which changes may have caused a form of impact on it.
 However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the change.
 
@@ -58,21 +59,21 @@ On adding the firewall rule, iTop adds everything related to the firewall to thi
 To see a Change's complete *possible* impact, you can still view the *Impact Analysis* tab.
 
 
-## [Tweak] Class: Functional CI - show all related tickets 
+### Class: Functional CI - show all related tickets 
 I think it used to be default behavior in iTop to show all related tickets for a CI. 
 Anyhow, in my case I want to have quick access to the complete overview of tickets. 
 This model change takes care of that, so you can for example easily see all issues related to a PC. 
  
-## [Tweak] Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
+### Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
 Allows a normal change to still be rejected in any phase prior to implementation.
 
-## [Tweak] Class: NormalChange and RoutineChange (ITIL) - don't make private log read-only
+### Class: NormalChange and RoutineChange (ITIL) - don't make private log read-only
 Title can always be changed.
 
-## [Tweak] Class: NormalChange and RoutineChange (ITIL) - don't make title read-only
+### Class: NormalChange and RoutineChange (ITIL) - don't make title read-only
 Title can always be changed.
 
-## [Tweak] Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
+### Class: User Request (ITIL) - don't automatically add impacted CIs (on insert/update)
 It's nice to pick any CI and see which tickets may have caused a form of impact on it.
 However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the user request.
 
@@ -81,7 +82,7 @@ On adding the firewall rule, iTop adds everything related to the firewall to thi
 Sadly, contrary to a Change, the User Request does not have the *Impact Analysis* tab.
 
 
-## [Tweak] Class: User Request (ITIL) - don't make title read-only (on resolve)
+### Class: User Request (ITIL) - don't make title read-only (on resolve)
 Tickets are quickly marked as resolved. This makes the title attribute read-only. 
 If you still want to give the ticket a more meaningful title, you need to reopen the ticket. 
 However, this may lead to users and agents receiving notifications (if configured). 
@@ -89,17 +90,17 @@ However, this may lead to users and agents receiving notifications (if configure
 This change in the datamodel makes sure you can modify the title any time without consequences.
 
 
-## [Tweak] Class: User Request (ITIL) - origin - add option 'in person'
+### Class: User Request (ITIL) - origin - add option 'in person'
 When using an internal help desk, people still often drop by or ask you something when you're around their workstation.
 
 
-## [Tweak] Class: User Request (ITIL) - public log after assign
+### Class: User Request (ITIL) - public log after assign
 Only show the public log after the ticket has been assigned. If you're working with mail notifications, 
 iTop can only trigger the notification once the ticket has been created. Showing the public log in the creation step 
 invites your helpdesk agents to immediately communicate with the end user - who never gets an email.
 
 
-## [Tweak] Class: User Request (ITIL) - remove resolution (on resolve)
+### Class: User Request (ITIL) - remove resolution (on resolve)
 A mandatory solution and resolution code are asked by default. 
 But we heavily rely on the private log to document our solutions.
 In our case, it would often a copy-paste of the latest public log entry.
@@ -110,7 +111,9 @@ Putting a single character in the solution field doesn't add anything either.
 
 
 
-## [New Class] Class: IP Devices  
+## New classes
+
+### Class: IP Devices  
 Originated as an adjustment to IP Phones.
 However, to make it more fitting for future purposes, I first added a class IP Device. 
 It's very similar to a network device, but it's been defined at the same level as PC, Printer and DataCenter Device.
@@ -137,7 +140,7 @@ It's unknown to me if you'll keep related documents etc.
 I wasn't satisfied with the default IPPhone class, so I never used it and had no data to lose. 
 
 
-## [New Class] Class: Monitor 
+### Monitor 
 This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial, extended with some fields (number of ports: VGA, HDMI, DisplayPort)
 
 However, one important issue has been fixed. If you use the original example, you can create a new monitor CI. 
@@ -145,6 +148,8 @@ If you want to define a new model, you can do so, but there's no model type "Mon
 You could select a different model type such as "Peripheral". 
 But, if you add another monitor CI, same brand, you notice the model you just added for the previous CI won't appear for you to select.
 
-## [Feature] Mail to Ticket Automation
+##  Features 
+
+###  Mail to Ticket Automation
 We extended the Combodo version with some additional options. See separate Wiki page.
 
