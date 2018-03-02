@@ -65,6 +65,9 @@ UIDL
 * **Behavior** - Delete or keep the message in the mailbox 	 	 
 * **Forward eMails (in error) To Address**
 
+
+***
+
 # Policy: Mail Size
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
@@ -76,34 +79,39 @@ UIDL
 * **Bounce subject**	 	 
 * **Bounce message**
 * **MIME Types** - one per line. Example: application/exe
+* Fallback: ignore forbidden attachments?
 	 	 
 # Policy: No subject
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
 * **Default subject** - example: (no subject)
-	 	 
+* Fallback: use specified default subject	 	 
  	 
 # Policy: Closed tickets
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
+* Fallback: reopen
  
 # Policy: Resolved tickets
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
+* Fallback: reopen
 	 	 
 # Policy: Unknown tickets
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
+* No fallback
  
 # Policy: Unknown caller
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
 * **Default values for new contact** - see example
+* Fallback: create contact, with specified defaults.
 
 ```
 	org_id:1  
@@ -117,6 +125,7 @@ UIDL
 * **eMail** Bounce to sender and delete 	 	 
 * **Bounce subject**	 	 
 * **Bounce message**
+* fallback: ignore
 	 	 
 # Policy: Undesired patterns
 * **eMail** Bounce to sender and delete 	 	 
