@@ -11,9 +11,9 @@ I'm also not taking into account compatibility with any (non) official extension
 
 Some tweaks to the data model are only available for the **ITIL**-compliant iTop.
 
-# Overview of our extensions and tweaks
+# Overview of our customization
 
-Tweaks
+Tweaks (changes/improvements)
 * **Class: Change (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: Change (ITIL) - don't make private log read-only**
 * **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
@@ -27,21 +27,23 @@ Tweaks
 * **Class: UserRequest (ITIL) - public log after assign**
 * **Class: UserRequest (ITIL) - remove resolution (on resolve)**
 
-Extensions
-* **Class: IP Devices** 
+New classes
+* **Class: IP Devices**
 * **Class: Monitor**  
+
+Features
 * **Feature: Mail to Ticket Automation**
  
 
 Details below.
 
 # Installing
-1. Place all folders with prefix jb- in iTop/web/extensions
-2. Make sure permissions of iTop/web/conf/production/config-itop.php are set to read/write
+1. Place all folders with prefix **jb-** in # iTop/web/extensions
+2. Make sure permissions of **iTop/web/conf/production/config-itop.php** are set to read/write
 3. Browse your iTop installation and re-run the iTop installation/upgrade wizard. ( example http://itop/web/setup ).
 
 # Upgrading
-1. Remove any previous versions of the extensions (iTop/web/extensions, folders starting with prefix: jb-).
+1. Remove any previous versions of my customizations (iTop/web/extensions, folders starting with prefix: jb-).
 2. See release notes if they contain any additional steps.
 3. Check steps for installation.
 
@@ -108,7 +110,7 @@ Putting a single character in the solution field doesn't add anything either.
 
 
 
-## [Feature] Class: IP Devices  
+## [New Class] Class: IP Devices  
 Originated as an adjustment to IP Phones.
 However, to make it more fitting for future purposes, I first added a class IP Device. 
 It's very similar to a network device, but it's been defined at the same level as PC, Printer and DataCenter Device.
@@ -135,7 +137,7 @@ It's unknown to me if you'll keep related documents etc.
 I wasn't satisfied with the default IPPhone class, so I never used it and had no data to lose. 
 
 
-## [Feature] Class: Monitor 
+## [New Class] Class: Monitor 
 This is mostly a copy of iTop's "Add Sample Class" extension, which is used in a tutorial, extended with some fields (number of ports: VGA, HDMI, DisplayPort)
 
 However, one important issue has been fixed. If you use the original example, you can create a new monitor CI. 
