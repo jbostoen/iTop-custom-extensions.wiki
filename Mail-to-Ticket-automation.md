@@ -1,11 +1,11 @@
-Our **Mail to Ticket automation** is a fork from Combodo's Mail to Ticket Automation (version 3.0.11). 
-One thing is important here: we highly recommend to set **use_message_id_as_uid** to 'true' in the config file in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!)
+Our **Mail to Ticket automation** is a **fork** from Combodo's Mail to Ticket Automation (version 3.0.11). 
+One thing is important here: we highly recommend to set **use_message_id_as_uid** to 'true' in the config file in a lot of cases to avoid duplicates (Combodo sets it to 'false' by default but this could be very undesired for IMAP connections!). Otherwise, configuration settings are mostly similar to https://www.itophub.io/wiki/page?id=extensions%3Aticket-from-email
 
-We noted a few situations where Combodo's implementation of Mail to Ticket Automation was not sufficient enough. 
+What is different? We noted a few situations where Combodo's implementation of Mail to Ticket Automation was not sufficient enough. 
 We added some options to bounce (ignore and auto-reply to) the message.
 * despite giving our (internal) users very specific guidelines, they kept sending mails with other recipients than just the helpdesk. When other recipients replied to all, this generated new tickets rather than it updated the ticket. We couldn't avoid this behavior with mail rules.
-* despite a bold red warning, people still replied to mails after a ticket was closed. But we never noticed those replies.
-* some similar situations
+* despite a bold red warning, people still replied to mails after a ticket was resolved or closed. But we never noticed those replies.
+* some specific situations where we wanted to inform the user why the mail bounces.
 
 
 # Basics about policies
