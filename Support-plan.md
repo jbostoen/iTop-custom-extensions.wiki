@@ -18,6 +18,7 @@ Future:
 ## Goal
 The goal is to keep supporting all extensions as long as they make sense. If iTop adds or removes a certain feature or changes datamodels, some extensions may become obsolete.
 
+# Compatibility 
 * development focus on the vanilla iTop installation.
 * these customizations **might** not be compatible with other extensions (including official ones). 
 * don't install both the Combodo Mail to Ticket and ours at the same time.
