@@ -24,3 +24,9 @@ These extensions are developed for internal use at the organization where I work
 
 Other changes will implement new classes which might not be supported in the future; depending on how things develop. Use those sort of extensions at your own risk.
 
+= Compatibility =
+* focus on the vanilla iTop installation.
+* these customizations **might** not be compatible with other extensions (including official ones). 
+** Don't install both the Combodo Mail to Ticket and ours at the same time.
+** No known issues with other official extensions 
+
