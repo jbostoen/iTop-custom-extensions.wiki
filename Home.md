@@ -68,11 +68,19 @@ This model change takes care of that, so you can for example easily see all issu
 It's nice to pick any CI and see which changes may have caused a form of impact on it.
 However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the change.
 
-Say you add a firewall rule to opn up a new port for one specific application. 
+Say you add a firewall rule to open up a new port for one specific application. 
 On adding the firewall rule, iTop adds everything related to the firewall to this user request.
 To see a Change's complete *possible* impact, you can still view the *Impact Analysis* tab.
 ### Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
 Allows a normal change to still be rejected in any phase prior to implementation.
+
+
+### Class: Incident Management (ITIL) - don't automatically add impacted CIs (on insert/update)
+It's nice to pick any CI and see which changes may have caused a form of impact on it.
+However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the incident.
+
+Say an ESXi-server goes down. You'd get everything related to it.
+To see an Incident's complete *possible* impact, you can still view the *Impact Analysis* tab.
 
 ### Class: NormalChange and RoutineChange (ITIL) - don't make private log read-only
 Title can always be changed.
