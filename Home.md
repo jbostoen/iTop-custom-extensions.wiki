@@ -16,6 +16,7 @@ Tweaks (changes/improvements)
 * **Class: Change (ITIL) - don't make private log read-only**
 * **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: Functional CI - show all related tickets (not only active)**
+* **Class: Incident Management (ITIL) - don't automatically add impacted CI's (on insert/update)**
 * **Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)**
 * **Class: NormalChange and RoutineChange (ITIL) - don't make title read-only**
 * **Class: UserRequest (ITIL) - don't automatically add impacted CI's (on insert/update)**
@@ -62,6 +63,14 @@ I think it used to be default behavior in iTop to show all related tickets for a
 Anyhow, in my case I want to have quick access to the complete overview of tickets. 
 This model change takes care of that, so you can for example easily see all issues related to a PC. 
  
+
+### Class: Change (ITIL) - don't automatically add impacted CIs (on insert/update)
+It's nice to pick any CI and see which changes may have caused a form of impact on it.
+However, it's rather distracting and counterproductive to see all *potentially impacted* (computed) CI's when you view the change.
+
+Say you add a firewall rule to opn up a new port for one specific application. 
+On adding the firewall rule, iTop adds everything related to the firewall to this user request.
+To see a Change's complete *possible* impact, you can still view the *Impact Analysis* tab.
 ### Class: NormalChange and RoutineChange (ITIL) - reject anytime (before implement)
 Allows a normal change to still be rejected in any phase prior to implementation.
 
