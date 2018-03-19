@@ -67,4 +67,10 @@ There is (was?) an issue in the official Combodo example, where you'll be unable
 * CI switch (Network Device): uplink. Network port = from regular switch, device port = belongs to other switch
 
 
+
+# Triggers
+## Notifications, triggers: States
+A state is really a phase in the lifecycle. 'on entering/leaving a state' should be seen as: ticket is assigned, reassigned, closed, resolved. There's currently no standard implementation in iTop to send a notification on changing an attribute (e.g. server = inactive).
+
+
  
