@@ -73,4 +73,5 @@ There is (was?) an issue in the official Combodo example, where you'll be unable
 A state is really a phase in the lifecycle. 'on entering/leaving a state' should be seen as: ticket is assigned, reassigned, closed, resolved. There's currently no standard implementation in iTop to send a notification on changing an attribute (e.g. server = inactive).
 
 
- 
+# Themes
+* css -> contains two .scss-files with some variables, but lots of them are still hardcoded...
